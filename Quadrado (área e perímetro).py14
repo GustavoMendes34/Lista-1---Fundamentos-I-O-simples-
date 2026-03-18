@@ -1,0 +1,3 @@
+lado = float(input())
+print("Área:", lado**2)
+print("Perímetro:", 4 * lado)

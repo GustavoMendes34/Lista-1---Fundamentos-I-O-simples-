@@ -1,0 +1,3 @@
+salario = float(input())
+aumento = float(input())
+print(salario * (1 + aumento/100))

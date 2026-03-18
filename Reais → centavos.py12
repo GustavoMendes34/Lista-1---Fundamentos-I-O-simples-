@@ -1,0 +1,2 @@
+reais = float(input())
+print(int(reais * 100), 'centavos')

@@ -1,0 +1,11 @@
+valor = input()
+
+try:
+    int(valor)
+    print("Inteiro")
+except:
+    try:
+        float(valor)
+        print("Decimal")
+    except:
+        print("Texto")

@@ -1,0 +1,6 @@
+n = float(input())
+
+if n.is_integer():
+    print("Inteiro")
+else:
+    print("Decimal")

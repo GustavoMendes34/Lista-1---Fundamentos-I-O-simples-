@@ -1,0 +1,3 @@
+m = float(input())
+print(m * 100, 'cm')
+print(m * 1000, 'mm')
